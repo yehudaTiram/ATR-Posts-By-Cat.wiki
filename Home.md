@@ -36,6 +36,9 @@ Will display posts from all products categories.
 
 Note the taxonomy="product_cat". You must define the taxonomy if you refer to a taxonomy that is not the default "category"
 
+### [posts-list  terms='4,15' posts_per_page="2" ]
+
+Will display posts from categories with IDs 4,15 with 2 posts in page and "Previous" "Next" pager
 
 
 
