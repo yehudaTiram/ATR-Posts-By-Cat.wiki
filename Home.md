@@ -1,4 +1,4 @@
-# Welcome to the ATR-Posts-By# -Cat wiki!
+# Welcome to the ATR Posts By Cat wiki!
 
 This Wordpress plugin provide a shortcode for displaying posts. It meant to be easy to use and as versatile as possible.
 
